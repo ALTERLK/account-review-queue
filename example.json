@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "name_email_similarity": 0.57,
+      "prev_address_months_count": -1,
+      "current_address_months_count": 36,
+      "days_since_request": 0.25,
+      "intended_balcon_amount": 42.3,
+      "payment_type": "AA",
+      "zip_count_4w": 1500,
+      "velocity_6h": 5000,
+      "velocity_24h": 5400,
+      "velocity_4w": 5500,
+      "bank_branch_count_8w": 3,
+      "date_of_birth_distinct_emails_4w": 4,
+      "email_is_free": 1,
+      "phone_home_valid": 0,
+      "phone_mobile_valid": 1,
+      "bank_months_count": 15,
+      "has_other_cards": 1,
+      "proposed_credit_limit": 1000,
+      "foreign_request": 0,
+      "source": "INTERNET",
+      "session_length_in_minutes": 8.1,
+      "device_os": "linux",
+      "keep_alive_session": 1,
+      "device_distinct_emails_8w": 1
+    }
+  ]
+}

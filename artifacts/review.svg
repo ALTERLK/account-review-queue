@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="455" viewBox="0 0 1040 455" role="img" aria-labelledby="title desc">
+<title id="title">Monthly fraud screening at two percent review capacity</title>
+<desc id="desc">Out-of-time evaluation of synthetic account applications. Same review volume for both rankers.</desc>
+<rect x="0" y="0" width="1040" height="455" fill="#f7fafc"/>
+<rect x="0" y="0" width="1040" height="6" fill="#006a62"/>
+<text x="36" y="46" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#006a62" text-anchor="start">ACCOUNT REVIEW    /    BAF BASE    /    MONTHS 6–7</text>
+<text x="36" y="94" font-family="Segoe UI,Arial,sans-serif" font-size="35" font-weight="700" fill="#132d42" text-anchor="start">133 more fraud cases in the same 4,099 reviews</text>
+<text x="36" y="131" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#40576a" text-anchor="start">205,011 synthetic applications   ·   2,878 fraud labels   ·   2% monthly review capacity</text>
+<text x="36" y="183" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#40576a" text-anchor="start">Ranking method</text>
+<text x="270" y="183" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#40576a" text-anchor="start">Fraud cases sent to review</text>
+<text x="839" y="183" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#40576a" text-anchor="end">Recall</text>
+<text x="1000" y="183" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#40576a" text-anchor="end">False referrals</text>
+<text x="36" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#132d42" text-anchor="start">Depth-3 tree</text>
+<rect x="270" y="203" width="163.97" height="19" fill="#4e6e89"/>
+<text x="446" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#4e6e89" text-anchor="start">409</text>
+<text x="839" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">14.21%</text>
+<text x="1000" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">3,690</text>
+<text x="36" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#132d42" text-anchor="start">Logistic regression</text>
+<rect x="270" y="245" width="267.01" height="19" fill="#4e6e89"/>
+<text x="550" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#4e6e89" text-anchor="start">666</text>
+<text x="839" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">23.14%</text>
+<text x="1000" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">3,433</text>
+<text x="36" y="304" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#132d42" text-anchor="start">Without activity¹</text>
+<rect x="270" y="287" width="267.81" height="19" fill="#4e6e89"/>
+<text x="550" y="304" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#4e6e89" text-anchor="start">668</text>
+<text x="839" y="304" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">23.21%</text>
+<text x="1000" y="304" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">3,431</text>
+<text x="36" y="346" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#006a62" text-anchor="start">LightGBM</text>
+<rect x="270" y="329" width="320.33" height="19" fill="#006a62"/>
+<text x="603" y="346" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#006a62" text-anchor="start">799</text>
+<text x="839" y="346" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">27.76%</text>
+<text x="1000" y="346" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#132d42" text-anchor="end">3,300</text>
+<rect x="36" y="368" width="964" height="1" fill="#c7d5de"/>
+<text x="36" y="399" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" fill="#132d42" text-anchor="start">A fixed score cut-off added 808 reviews for 74 additional fraud cases.</text>
+<text x="36" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#40576a" text-anchor="start">¹ LightGBM excluding nine activity, reuse and session features. Counts combine two monthly queues.</text>
+</svg>

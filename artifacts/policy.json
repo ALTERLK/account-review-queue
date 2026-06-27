@@ -1,0 +1,71 @@
+{
+  "model_sha256": "cd7aa0ad61e189f97b2270a3cd602df3ac0ffd1a62ab4d71a46cb6cf401be756",
+  "dataset_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+  "levels": {
+    "payment_type": [
+      "AA",
+      "AB",
+      "AC",
+      "AD",
+      "AE"
+    ],
+    "source": [
+      "INTERNET",
+      "TELEAPP"
+    ],
+    "device_os": [
+      "linux",
+      "macintosh",
+      "other",
+      "windows",
+      "x11"
+    ]
+  },
+  "columns": [
+    "name_email_similarity",
+    "prev_address_months_count",
+    "current_address_months_count",
+    "days_since_request",
+    "intended_balcon_amount",
+    "zip_count_4w",
+    "velocity_6h",
+    "velocity_24h",
+    "velocity_4w",
+    "bank_branch_count_8w",
+    "date_of_birth_distinct_emails_4w",
+    "email_is_free",
+    "phone_home_valid",
+    "phone_mobile_valid",
+    "bank_months_count",
+    "has_other_cards",
+    "proposed_credit_limit",
+    "foreign_request",
+    "session_length_in_minutes",
+    "keep_alive_session",
+    "device_distinct_emails_8w",
+    "payment_type_0",
+    "payment_type_1",
+    "payment_type_2",
+    "payment_type_3",
+    "payment_type_4",
+    "source_0",
+    "source_1",
+    "device_os_0",
+    "device_os_1",
+    "device_os_2",
+    "device_os_3",
+    "device_os_4"
+  ],
+  "frozen_cut": 0.06362865021061533,
+  "queue_fraction": 0.02,
+  "train_months": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation_month": 5,
+  "iterations": 182,
+  "ablated_iterations": 202
+}

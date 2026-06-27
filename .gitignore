@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.pyc
+.ruff_cache/
+data/
+*.npz
+*.zip
+.env
+Base.csv
+*.log

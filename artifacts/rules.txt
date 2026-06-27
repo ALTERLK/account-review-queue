@@ -1,0 +1,16 @@
+|--- proposed_credit_limit <= 1700.00000
+|   |--- device_os_3 <= 0.50000
+|   |   |--- current_address_months_count <= 46.50000
+|   |   |   |--- weights: [239071.00000, 569.00000] class: 0
+|   |   |--- current_address_months_count >  46.50000
+|   |   |   |--- weights: [249805.00000, 1947.00000] class: 0
+|   |--- device_os_3 >  0.50000
+|   |   |--- date_of_birth_distinct_emails_4w <= 3.50000
+|   |   |   |--- weights: [19000.00000, 982.00000] class: 0
+|   |   |--- date_of_birth_distinct_emails_4w >  3.50000
+|   |   |   |--- weights: [157531.00000, 2756.00000] class: 0
+|--- proposed_credit_limit >  1700.00000
+|   |--- name_email_similarity <= 0.57119
+|   |   |--- weights: [1712.00000, 288.00000] class: 0
+|   |--- name_email_similarity >  0.57119
+|   |   |--- weights: [1807.00000, 198.00000] class: 0

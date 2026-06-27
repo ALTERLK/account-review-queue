@@ -1,0 +1,10 @@
+# Account review study protocol
+
+**Question.** Given a fixed investigation budget, can a nonlinear ranker find more labelled fraud than logistic regression without increasing the number of applications sent to reviewers? This is an offline screening simulation. There is no automatic account block.
+
+- Population: all applications in the synthetic BAF Base file. Rows are applications, not necessarily unique people. Months 0–4 train the models. Month 5 selects boosting iterations by average precision and sets a fixed alert threshold. Months 6 and 7 are the out-of-time evaluation. Monthly totals and prevalence were inspected for split planning. No test labels are used to tune weights, thresholds or feature choice.
+- Exclude the label, month, constant fraud count, age, income, employment, housing status and existing credit score. Retain numeric sentinels as supplied. Learn categorical levels on training rows only. Compare a standardised logistic regression, a shallow decision tree, LightGBM and an ablation dropping activity, reuse and session signals.
+- Primary comparison: full LightGBM versus logistic regression at 2% monthly review capacity, rounded down independently each month. Report captured fraud, recall, precision, false referrals and false-positive rate. Secondary budgets are 0.5%, 1% and 5%. The 2% capacity is an illustrative staffing assumption.
+- Use a seeded random tie-breaker shared across methods. Compare the monthly ranking with the score cut-off frozen on month 5. A monthly queue requires all scores for that month. The cut-off can run on arrival but does not guarantee a quota.
+- Estimate uncertainty with 500 paired resamples of applications within each test month, re-ranking to the same budget on each draw. These intervals condition on the fitted models. They do not estimate future temporal drift, account-level dependence or retraining uncertainty.
+- Audit false referrals separately for ages below 50 and 50 or above, with age used only in reporting. Group differences are descriptive. A proxy can remain even if age is excluded. No production or cross-platform performance is inferred.

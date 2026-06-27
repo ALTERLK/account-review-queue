@@ -1,0 +1,3 @@
+month,n,fraud,budget,lightgbm,logistic,gbm_without_activity,shallow_tree,above_cut,fixed_cut
+6,108168,1450,2163,388,327,330,185,2882,448
+7,96843,1428,1936,411,339,338,224,2025,425
